@@ -32,7 +32,22 @@ Specific objectives:
 •	Identify the product categories and product types that contribute most revenue.
 •	Recommend actions on staffing, stock and promotions.
 
-# DATESET DESCRIPTION
+
+# DATASET DESCRIPTION
+
+|ITEM | DETAIL|
+
+|Subject | Coffee shop sales transactions|
+|period | January to June 2023|
+|Number of records | 149,117 rows and 11 columns with additional 6 columns|
+|Store location | 3 ( Hell's Kitchen, Astoria, Lower Manhattan)|
+|Product | 9|
+|Product types | 29|
+|Treading hours in the data | 6:00am to 8:59pm (hours 6 to 20)|
+
+
+
+
 
 
 
